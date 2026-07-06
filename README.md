@@ -17,3 +17,12 @@ OpenCV ,
 NumPy,
 Matplotlib ,
 Google Colab .
+
+Face-Recognition-System/
+│
+├── FaceRecognition.ipynb
+├── StartPhoto.jpg
+├── Test1.jpg
+├── Test2.jpg
+├── Test3 (not in the pic).jpg
+└── Test4.jpg
