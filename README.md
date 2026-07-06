@@ -11,9 +11,9 @@ Output — the reference photo and test photo are displayed side by side, each w
 
 
 Tech Stack :
-Python
-face_recognition 
-OpenCV 
-NumPy
-Matplotlib 
-Google Colab 
+Python,
+face_recognition ,
+OpenCV ,
+NumPy,
+Matplotlib ,
+Google Colab .
